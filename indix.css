@@ -1,6 +1,6 @@
 :root{
     --black:#111828;
-    --cyan : #00d2d3;
+    --cyan : #05c7c7;
     --baby-blue:#eef2ff;
     --white:#f9fafb;
     --font-size:64px;
@@ -16,7 +16,11 @@
 body{ 
     max-width: 100%;
     min-width: 300px;
-    background-color:#12123e;
+    background-image:url(ffflux\ \(1\).svg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
 }
 fieldset {
     display:grid;
@@ -69,6 +73,19 @@ input[type="password"]:focus {
   transform: translateY(0) scale(1.04);
   box-shadow: 0 0 3px 5px rgba(3, 243, 243, 0.171);
 }
+label[for="rem"] {
+    display: inline-block;
+    margin-right: calc(var(--space) * 0.5);
+    font-size: calc(var(--font-size) / 3.5);
+    font-weight: 500;
+    color: var(--white);
+}
+input[type="checkbox"] {
+  display: inline-block;
+    width:10%;
+    height: 20px;
+    accent-color: var(--cyan);
+}
 .button{
      display: flex;
      flex-direction: row;
@@ -111,6 +128,10 @@ button[type="reset"]:hover {
     color: var(--black);
 }
 @media(max-width :1024px){
+   body{
+       position: relative;
+       min-height: 100vh;
+    }
    fieldset{
     width: 300px;
     height:50vh;
@@ -121,6 +142,10 @@ button[type="reset"]:hover {
    }
   }
    @media(max-width:600px){
+    body{
+       position: relative;
+       min-height: 100vh;
+    }
     fieldset{
         width: 250px;
         height:50vh;
